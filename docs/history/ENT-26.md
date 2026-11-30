@@ -25,13 +25,13 @@ Record our main technical decisions in one place, for the team and for the profe
 
 ### 3. API: NestJS · Database: PostgreSQL + Prisma
 
-- **Context:** Users have accounts on our own backend (Nov 10 meeting). Prisma follows the proven structure of an earlier project (RevMatchMarket) and matches the ESM setup (ENT-21). 🔴 **TO ASK (Csongor): Why NestJS and PostgreSQL? Which alternatives were considered?**
+- **Context:** Users have accounts on our own backend (Nov 10 meeting). Prisma follows the proven structure of an earlier project (RevMatchMarket) and matches the ESM setup (ENT-21). NestJS and PostgreSQL were chosen because they are widely used today, the team has personal experience with them, and they scale well (Csongor, PR #6).
 - **Decision:** NestJS with TypeScript in `apps/api` (ENT-13). PostgreSQL with Prisma ORM 7 (ENT-21).
 - **Consequences:** Endpoints are documented through Swagger at `/api` (Linear doc "How to use Docs directory"). The first database migration is created only after the data model is agreed in ENT-25 (ENT-21).
 
 ### 4. Auth: our own JWT, no auth provider
 
-- **Context:** Walk history is stored on the server, so users need accounts (Nov 10 meeting). httpOnly cookies protect against XSS in a browser, which does not apply to a native app, and cookie-based authentication is documented as unreliable in React Native (ENT-20). 🔴 **TO ASK (Csongor): Why our own JWT instead of an auth provider?**
+- **Context:** Walk history is stored on the server, so users need accounts (Nov 10 meeting). httpOnly cookies protect against XSS in a browser, which does not apply to a native app, and cookie-based authentication is documented as unreliable in React Native (ENT-20). We use our own JWT for now because Csongor already has experience with this exact setup and it gives us full control. An OAuth provider can be considered later (Csongor, PR #6).
 - **Decision:** Our own JWT login in the API. The app sends the token as a bearer token, not as a cookie (ENT-20).
 - **Consequences:** The app stores the token securely on the device (ENT-28). Token lifetime is agreed in ENT-25.
 
