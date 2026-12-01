@@ -1,0 +1,23 @@
+apps/mobile/global.css
+  s_0ddeb8134c057c::t_1253981515b0f4 28
+  s_0ddeb8134c057c::t_4cd5b0a8fafa8d 3-27
+docs/history/ENT-52.md
+  s_0ddeb8134c057c::t_dde2b8db7cf862 1-29,34-41
+  s_0ddeb8134c057c::t_793012a551b2ea 30-33
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "9bbe0b0e096fe1cdf9e59eda1fc903e4c90d855b",
+  "prompts": {},
+  "sessions": {
+    "s_0ddeb8134c057c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23253-9bb4-7ab3-9792-d697d7ffbb29",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Daniel Studera <daniel.studera@gmail.com>"
+    }
+  }
+}
