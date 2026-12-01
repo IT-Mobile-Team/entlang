@@ -1,6 +1,6 @@
 # ENT-51: Update Expo SDK to 58.1
 
-Ticket: https://linear.app/it-mobile-team/issue/ENT-51 · PR: #<pr> · Date: 2026-12-01
+Ticket: https://linear.app/it-mobile-team/issue/ENT-51 · PR: #9 · Date: 2026-12-01
 Builds on: ENT-17
 
 ## Goal
@@ -40,3 +40,4 @@ plus the regenerated `package-lock.json`. No code changes.
 ## Contributors
 
 - Daniel Studera (implementation, review), Claude Code (Claude Opus 5.5)
+- git-ai (`266f663`): 45 of 45 added lines by Claude Opus 5.5, `package-lock.json` excluded
