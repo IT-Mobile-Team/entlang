@@ -7,8 +7,6 @@ Builds on: ENT-11, ENT-12, ENT-13, ENT-17, ENT-20, ENT-21, ENT-23, Nov 10 meetin
 
 Record our main technical decisions in one place, for the team and for the professors on Nov 19.
 
-> 🔴 = not written down in Linear or the repo yet. Must be asked before merge.
-
 ## Decisions
 
 ### 1. App: React Native, Expo, TypeScript
@@ -63,7 +61,7 @@ This document. The decisions above are recorded as decided in the linked tickets
 | Icon set | Melanie | ENT-24 |
 | Map library | Sander | ENT-11 |
 | Routing engine | Jakob | ENT-12 |
-| Hosting | 🔴 **TO ASK: no owner yet** | ENT-23 |
+| Hosting | Jakob | ENT-23 |
 
 ## Contributors
 
