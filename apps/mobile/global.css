@@ -16,6 +16,7 @@
   --color-entlang-text-muted: #6e7572;
   --color-entlang-paper: #ffffff;
   --color-entlang-forest: #2c4f52;
+  --color-entlang-water: #c9e4e6;
 
   /* Semantic aliases from the Figma tokens collection. */
   --color-entlang-primary-colour: var(--color-entlang-emerald);
