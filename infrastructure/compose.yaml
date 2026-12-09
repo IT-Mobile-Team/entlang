@@ -3,9 +3,9 @@ services:
     image: postgres:18
     container_name: postgres
     environment:
-        - POSTGRES_PASSWORD=${DB_PASSWORD}
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-entlang_dev_password}
     ports:
-      - "5432:5432"
+      - "127.0.0.1:5432:5432"
     volumes:
       - postgres_data:/var/lib/postgresql
     networks:
@@ -15,11 +15,13 @@ services:
     build:
       context: ../
       dockerfile: infrastructure/Dockerfile
+    environment:
+      DATABASE_URL: ${DATABASE_URL:-postgresql://postgres:${DB_PASSWORD:-entlang_dev_password}@db:5432/postgres}
     depends_on:
     - db
     container_name: backend
     ports:
-      - "${BACKEND_PORT}:3000"
+      - "${BACKEND_PORT:-3001}:3000"
     networks:
       - entlang_net
     restart: on-failure

@@ -1,0 +1,5 @@
+$kind: http-request
+name: Database Health
+url: "{{baseUrl}}/health"
+method: GET
+order: 1794051272370

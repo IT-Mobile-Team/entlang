@@ -6,3 +6,4 @@
 **/*.tsbuildinfo
 **/.env
 **/.env.*
+apps/api/src/generated/prisma

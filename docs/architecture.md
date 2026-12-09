@@ -13,6 +13,8 @@ Module details belong in code comments, TSDoc and Swagger, setup in the root `RE
 
 ## Data model
 
+The NestJS API uses Prisma with the PostgreSQL driver adapter. `PrismaModule` provides a shared `PrismaService` that opens the connection on startup and disconnects on shutdown. The schema is loaded from `apps/api/src/`, where model files live alongside their owning modules.
+
 See the ER diagram: [`diagrams/database/er-diagram.excalidraw.svg`](diagrams/database/er-diagram.excalidraw.svg)
 
 ## Main flows

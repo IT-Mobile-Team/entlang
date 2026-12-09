@@ -20,12 +20,13 @@ How to set up the repo to start developing (backend only for now).
 
 ### Local setup (backend)
 
-Run the API directly with Node.js. This is the fastest way to develop (hot reload).
+Run the API directly with Node.js for hot reload. Start PostgreSQL first using the database-only setup below or an existing local instance.
 
 ```bash
 cd apps/api
 npm ci
 cp .env.example .env   # then adjust values
+npx prisma generate
 npm run start:dev
 ```
 
@@ -46,14 +47,29 @@ npm run start:dev
 | Variable | Example | Description |
 | --- | --- | --- |
 | `PORT` | `3001` | Port the API listens on. Falls back to `3000` if not set. |
+| `DATABASE_URL` | `postgresql://postgres:entlang_dev_password@localhost:5432/postgres` | This URL works with the default Compose database. For custom credentials, percent-encode special characters in the password. |
+
+#### Prisma commands
+
+Run these from `apps/api/` after `npm ci`. `npx` uses the project's installed Prisma CLI.
+
+```bash
+npx prisma validate                          # validate the schema
+npx prisma generate                          # regenerate the client after schema changes
+npx prisma migrate dev --name migration_name # create and apply a development migration
+npx prisma studio                            # inspect the database in Prisma Studio
+```
+
+Validation and generation work without `DATABASE_URL` or a running database. The API, migrations and Studio need a reachable PostgreSQL instance. Once a model is added, create the first migration under `apps/api/prisma/migrations/`, then regenerate the client.
+
+The shared generator and datasource live in `apps/api/src/schema.prisma`. Add model files beside their NestJS modules, for example `apps/api/src/users/user.prisma`. The generated client in `apps/api/src/generated/prisma/` is gitignored.
 
 ### Docker Compose
 
-Runs the database and the backend in containers.
+Starts the database and backend with local development defaults. An `infrastructure/.env` file is optional.
 
 ```bash
 cd infrastructure
-cp .env.example .env   # then adjust values
 docker compose up --build -d
 ```
 
@@ -61,16 +77,21 @@ Services (ports, images and volumes: see `infrastructure/compose.yaml`):
 
 - `db`: PostgreSQL. Data is kept in the `postgres_data` volume.
 - `backend`: the NestJS API, built from `infrastructure/Dockerfile` with the repo root as build context.
-  Reachable at `http://localhost:<BACKEND_PORT>`.
+  Reachable at `http://localhost:3001` by default.
 
-#### Environment variables (`infrastructure/.env`)
+With the defaults, the local API, Prisma Studio, and other tools on your machine can connect using
+`postgresql://postgres:entlang_dev_password@localhost:5432/postgres`. The backend container reaches PostgreSQL at
+`postgresql://postgres:entlang_dev_password@db:5432/postgres`. The published database port is bound to the host's loopback interface.
 
-| Variable | Example | Description |
+#### Optional overrides (`infrastructure/.env`)
+
+| Variable | Default | Description |
 | --- | --- | --- |
-| `DB_PASSWORD` | `example` | Password for the `postgres` user. |
+| `DB_PASSWORD` | `entlang_dev_password` | Password for the `postgres` user when a volume is first initialized. For a volume you already initialized, set `DB_PASSWORD` to its original password. |
 | `BACKEND_PORT` | `3001` | Host port for the API. |
+| `DATABASE_URL` | Built from `DB_PASSWORD` and the `db` service hostname | Set this explicitly when the password contains URL-reserved characters. Use the same password as `DB_PASSWORD`, percent-encoded for the URL. |
 
-`infrastructure/.env` is gitignored, too. `.env` files, `node_modules`, `dist` and `.git` are never copied
+To customize these settings, copy `infrastructure/.env.example` to `infrastructure/.env` and edit the values. The file is gitignored. `.env` files, `node_modules`, `dist` and `.git` are never copied
 into the Docker image (see `infrastructure/Dockerfile.dockerignore`).
 
 #### Useful commands
@@ -93,7 +114,7 @@ docker build -f infrastructure/Dockerfile -t entlang_backend .
 
 ### Recommended: only the database in Docker
 
-Run only the database in Docker and the API locally with hot reload:
+Set up the local API as shown above, then run only PostgreSQL in Docker and start the API locally with hot reload.
 
 ```bash
 cd infrastructure
@@ -103,7 +124,7 @@ cd ../apps/api
 npm run start:dev
 ```
 
-The API then reaches the database on `localhost:5432`.
+The URL in `apps/api/.env.example` matches the default database. If you customize the database credentials, update `apps/api/.env` to match.
 
 ### Check that it works
 
