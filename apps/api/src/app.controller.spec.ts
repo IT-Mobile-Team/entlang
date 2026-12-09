@@ -5,15 +5,15 @@ import { PrismaService } from './prisma/prisma.service.js';
 
 describe('AppController', () => {
   let appController: AppController;
-  const checkConnection = vi.fn<PrismaService['checkConnection']>();
+  const queryRaw = vi.fn<PrismaService['$queryRaw']>();
 
   beforeEach(async () => {
-    checkConnection.mockReset();
+    queryRaw.mockReset();
     const app: TestingModule = await Test.createTestingModule({
       controllers: [AppController],
       providers: [
         AppService,
-        { provide: PrismaService, useValue: { checkConnection } },
+        { provide: PrismaService, useValue: { $queryRaw: queryRaw } },
       ],
     }).compile();
 
@@ -27,20 +27,28 @@ describe('AppController', () => {
   });
 
   describe('health', () => {
-    it('reports the database as up when the query succeeds', async () => {
-      checkConnection.mockResolvedValue(undefined);
+    it('reports that the API is running without querying the database', () => {
+      expect(appController.health()).toEqual({ ok: true });
+      expect(queryRaw).not.toHaveBeenCalled();
+    });
+  });
 
-      await expect(appController.getHealth()).resolves.toEqual({
-        status: 'ok',
-        database: 'up',
+  describe('db-health', () => {
+    it('returns the database timestamp when the query succeeds', async () => {
+      const now = new Date('2026-12-09T12:00:00.000Z');
+      queryRaw.mockResolvedValue([{ now }]);
+
+      await expect(appController.dbHealth()).resolves.toEqual({
+        ok: true,
+        now,
       });
-      expect(checkConnection).toHaveBeenCalledOnce();
+      expect(queryRaw).toHaveBeenCalledOnce();
     });
 
     it('returns a generic 503 when the query fails', async () => {
-      checkConnection.mockRejectedValue(new Error('Connection failed'));
+      queryRaw.mockRejectedValue(new Error('Connection failed'));
 
-      await expect(appController.getHealth()).rejects.toMatchObject({
+      await expect(appController.dbHealth()).rejects.toMatchObject({
         status: 503,
         response: { status: 'error', database: 'down' },
       });

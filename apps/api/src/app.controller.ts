@@ -17,22 +17,33 @@ export class AppController {
 
   @Get('health')
   @ApiOkResponse({
+    description: 'The API is running.',
+    schema: { example: { ok: true } },
+  })
+  health() {
+    return { ok: true };
+  }
+
+  @Get('db-health')
+  @ApiOkResponse({
     description: 'PostgreSQL responded to the health check.',
-    schema: { example: { status: 'ok', database: 'up' } },
+    schema: { example: { ok: true, now: '2026-12-09T12:00:00.000Z' } },
   })
   @ApiServiceUnavailableResponse({
     description: 'PostgreSQL is unavailable.',
     schema: { example: { status: 'error', database: 'down' } },
   })
-  async getHealth() {
+  async dbHealth() {
     try {
-      await this.prisma.checkConnection();
+      const result = await this.prisma.$queryRaw<
+        { now: Date }[]
+      >`SELECT NOW() as now;`;
+      return { ok: true, now: result[0]?.now };
     } catch {
       throw new ServiceUnavailableException({
         status: 'error',
         database: 'down',
       });
     }
-    return { status: 'ok', database: 'up' };
   }
 }

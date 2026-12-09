@@ -8,8 +8,6 @@ import { ConfigService } from '@nestjs/config';
 import { PrismaPg } from '@prisma/adapter-pg';
 import { PrismaClient } from '../generated/prisma/client.js';
 
-const DATABASE_TIMEOUT_MS = 2_000;
-
 /** Manages the PostgreSQL connection for the Nest application. */
 @Injectable()
 export class PrismaService
@@ -20,30 +18,20 @@ export class PrismaService
 
   constructor(config: ConfigService) {
     const connectionString = config.getOrThrow<string>('DATABASE_URL');
-    super({
-      adapter: new PrismaPg({
-        connectionString,
-        connectionTimeoutMillis: DATABASE_TIMEOUT_MS,
-        query_timeout: DATABASE_TIMEOUT_MS,
-      }),
-    });
+    const adapter = new PrismaPg({ connectionString });
+    super({ adapter });
   }
 
   async onModuleInit() {
     await this.$connect();
     try {
       // PrismaPg creates its pool lazily, so a query verifies connectivity.
-      await this.checkConnection();
+      await this.$queryRaw`SELECT 1`;
     } catch (error) {
       await this.$disconnect();
       throw error;
     }
     this.logger.log('Connected to PostgreSQL');
-  }
-
-  /** Runs a lightweight query to verify that PostgreSQL is reachable. */
-  async checkConnection(): Promise<void> {
-    await this.$queryRaw`SELECT 1`;
   }
 
   async onModuleDestroy() {
