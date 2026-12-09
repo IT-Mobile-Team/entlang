@@ -33,7 +33,7 @@ Tool-specific config (hooks, permissions, MCP servers) stays per tool, e.g. `.cl
 ## Checks
 
 Before finishing, run the CI checks (`.github/workflows/ci.yml`) for every app that changed.
-API, from `apps/api/`: `npm run lint && npm run format:check && npm run build && npm test`
+API, from `apps/api/`: `npx prisma validate && npx prisma generate && npm run lint && npm run format:check && npm run build && npm test`
 
 ## AI attribution (git-ai)
 

@@ -15,8 +15,8 @@
     "start:prod": "node dist/main.js",
     "lint": "eslint \"src/**/*.ts\"",
     "lint:fix": "eslint \"src/**/*.ts\" --fix",
-    "format": "prettier --write \".prettierrc\" \"eslint.config.mjs\" \"nest-cli.json\" \"package.json\" \"src/**/*.ts\" \"tsconfig*.json\" \"vitest.config.ts\"",
-    "format:check": "prettier --check \".prettierrc\" \"eslint.config.mjs\" \"nest-cli.json\" \"package.json\" \"src/**/*.ts\" \"tsconfig*.json\" \"vitest.config.ts\"",
+    "format": "prettier --write \".prettierrc\" \"eslint.config.mjs\" \"nest-cli.json\" \"package.json\" \"prisma.config.ts\" \"src/**/*.ts\" \"tsconfig*.json\" \"vitest.config.ts\"",
+    "format:check": "prettier --check \".prettierrc\" \"eslint.config.mjs\" \"nest-cli.json\" \"package.json\" \"prisma.config.ts\" \"src/**/*.ts\" \"tsconfig*.json\" \"vitest.config.ts\"",
     "test": "vitest run",
     "test:watch": "vitest",
     "test:cov": "vitest run --coverage",
@@ -28,6 +28,9 @@
     "@nestjs/core": "^12.0.1",
     "@nestjs/platform-express": "^12.0.1",
     "@nestjs/swagger": "^12.1.1",
+    "@prisma/adapter-pg": "7.10.1",
+    "@prisma/client": "7.10.1",
+    "pg": "8.23.1",
     "reflect-metadata": "^0.2.2",
     "rxjs": "^7.8.1"
   },
@@ -39,13 +42,20 @@
     "@types/express": "^5.0.0",
     "@types/node": "^26.0.0",
     "@vitest/coverage-v8": "^4.1.2",
+    "dotenv": "18.0.10",
     "eslint": "^10.14.0",
     "eslint-config-prettier": "^10.1.8",
     "globals": "^17.14.0",
     "prettier": "^3.4.2",
+    "prisma": "7.10.1",
     "source-map-support": "^0.5.21",
     "typescript": "^6.0.2",
     "typescript-eslint": "^8.72.1",
     "vitest": "^4.1.2"
+  },
+  "overrides": {
+    "@prisma/config": {
+      "effect": "3.22.6"
+    }
   }
 }
