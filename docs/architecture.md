@@ -8,7 +8,7 @@ Module details belong in code comments, TSDoc and Swagger, setup in the root `RE
 | Component | Path | Purpose |
 | --- | --- | --- |
 | API | `apps/api/` | NestJS REST API, Swagger UI at `/api` |
-| Mobile app | `apps/mobile/` | React Native / Expo (planned, ENT-17) |
+| Mobile app | `apps/mobile/` | React Native / Expo |
 | Infrastructure | `infrastructure/` | Docker image and Compose setup |
 
 ## Data model
@@ -17,4 +17,6 @@ See the ER diagram: [`diagrams/database/er-diagram.excalidraw.svg`](diagrams/dat
 
 ## Main flows
 
-_To be filled as features land (e.g. authentication with ENT-20)._
+The mobile app opens on Maps. Expo Router groups Maps, Statistics, Favorites, and Settings
+in `apps/mobile/src/app/(tabs)/`. Screens that open over the tabs, such as the step-budget
+screen from ENT-29, belong in the root stack.
