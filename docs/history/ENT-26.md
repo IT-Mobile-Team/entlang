@@ -38,6 +38,7 @@ Record our main technical decisions in one place, for the team and for the profe
 - **Context:** Mapbox was rejected because of cost and lock-in (Nov 10 meeting).
 - **Decision:** Maps and routing are based on OpenStreetMap data, with a self-hosted routing engine. Map library and routing engine are still open (see Open points).
 - **Consequences:** The routing engine must be able to generate a loop from a target distance (ENT-23). The public OpenStreetMap tiles are not meant for production app use (ENT-23).
+- **Routing candidate:** OpenRouteService’s round-trip API can generate a walking loop from a start point and an approximate target distance. It is a candidate based on the [map research](https://linear.app/it-mobile-team/document/research-map-front-end-backend-f71d82478643). The final routing engine choice remains open in [ENT-12](https://linear.app/it-mobile-team/issue/ENT-12/map-tiles-routing-backend).
 
 ### 6. Hosting · CI: GitHub Actions
 
