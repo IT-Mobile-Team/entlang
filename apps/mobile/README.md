@@ -79,9 +79,10 @@ It recognizes `className` by default.
 ## Routing
 
 The app uses [Expo Router](https://docs.expo.dev/router/introduction/). Every
-file in `src/app` is a screen. `src/app/_layout.tsx` is the root layout and
-`src/app/index.tsx` is the start screen. Typed routes are enabled, so
-`expo start` generates route types in `.expo/types`.
+file in `src/app` defines a screen or layout. The root layout hosts the stack,
+and `src/app/(tabs)/_layout.tsx` configures the floating tab bar. Maps
+starts at `src/app/(tabs)/index.tsx`. Typed routes are enabled, so `expo start`
+generates route types in `.expo/types`.
 
 ## Tests
 
