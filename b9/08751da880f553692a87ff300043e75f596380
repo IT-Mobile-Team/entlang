@@ -1,0 +1,32 @@
+docs/history/ENT-61.md
+  s_86e8ffdb87d542::t_4f5a8cbf0493c0 80-86
+  s_86e8ffdb87d542::t_52742fef4a679e 68-79
+  s_86e8ffdb87d542::t_59484a6f98e88e 33-67
+docs/diagrams/database/er-diagram.excalidraw.svg
+  s_86e8ffdb87d542::t_48e97bf2ee15d3 1-2
+docs/architecture.md
+  s_86e8ffdb87d542::t_5d8b5e94f8e77a 18,20
+docs/diagrams/database/er-diagram.excalidraw
+  s_86e8ffdb87d542::t_704a206bca726d 14,19,35,49,51,56,72,88
+  s_86e8ffdb87d542::t_48e97bf2ee15d3 4,7,9-12,25,27,33-34,39,44,46-48,62,64,70,76
+docs/diagrams/database/preview/er-diagram.excalidraw
+  s_86e8ffdb87d542::t_48e97bf2ee15d3 1-7728
+docs/diagrams/database/preview/er-diagram.excalidraw.svg
+  s_86e8ffdb87d542::t_48e97bf2ee15d3 1-2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "b908751da880f553692a87ff300043e75f596380",
+  "prompts": {},
+  "sessions": {
+    "s_86e8ffdb87d542": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2657f-62e5-7f60-90ac-03ba52d839dd",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Csongor Jánosi <jns.csngr@gmail.com>"
+    }
+  }
+}
