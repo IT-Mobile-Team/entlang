@@ -1,2 +1,29 @@
 @import 'tailwindcss';
 @import 'uniwind';
+
+/* Entlang Figma variables from the colors and tokens collections. */
+@theme static {
+  --color-entlang-emerald: #5fd48c;
+  --color-entlang-honeydew: #d7e8e0;
+  --color-entlang-mint-leaf: #65b47e;
+  --color-entlang-platinum: #e9efec;
+  --color-entlang-red-flag: #fd8282;
+  --color-entlang-lightgray: #ffffff;
+  --color-entlang-gray: #ffffff;
+  --color-entlang-darkgray: #ffffff;
+  --color-entlang-charcoal: #353434;
+  --color-entlang-cloud-7: #f7f8fa;
+  --color-entlang-text-muted: #6e7572;
+  --color-entlang-paper: #ffffff;
+  --color-entlang-forest: #2c4f52;
+  --color-entlang-water: #c9e4e6;
+
+  /* Semantic aliases from the Figma tokens collection. */
+  --color-entlang-primary-colour: var(--color-entlang-emerald);
+  --color-entlang-secondary-colour: var(--color-entlang-honeydew);
+  --color-entlang-black: var(--color-entlang-charcoal);
+  --color-entlang-white: var(--color-entlang-cloud-7);
+  --color-entlang-tertiary-colour: var(--color-entlang-mint-leaf);
+  --color-entlang-error: var(--color-entlang-red-flag);
+  --color-entlang-quaternary-colour: var(--color-entlang-platinum);
+}
