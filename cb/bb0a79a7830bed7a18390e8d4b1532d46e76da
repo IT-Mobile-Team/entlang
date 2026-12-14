@@ -1,0 +1,48 @@
+docs/history/ENT-50.md
+  s_0765937bc54ad2::t_8afb2c12cc00f1 26-27,46-47
+  s_5a75072aebe66a::t_784227cf237179 25
+  s_5a75072aebe66a::t_bfd23aaf572d02 35-36
+apps/mobile/src/app/(tabs)/statistics.tsx
+  s_5a75072aebe66a::t_784227cf237179 5
+apps/mobile/__tests__/tab-navigation.test.tsx
+  s_5a75072aebe66a::t_bfd23aaf572d02 12-15
+apps/mobile/src/app/(tabs)/_layout.tsx
+  s_0765937bc54ad2::t_c34bfc53ad3861 13,19-33,73,77,83,98,100-104,106,123,139
+  s_5a75072aebe66a::t_784227cf237179 10,47,54-55,57,64-67,108
+  s_0765937bc54ad2::t_44e086060708a8 105,137-138
+  s_0765937bc54ad2::t_8afb2c12cc00f1 53,56,75-76,78
+apps/mobile/src/app/(tabs)/favorites.tsx
+  s_5a75072aebe66a::t_784227cf237179 5
+apps/mobile/global.css
+  s_0765937bc54ad2::t_833fca368912e3 30-31,33
+  s_5a75072aebe66a::t_784227cf237179 29,32
+  s_0765937bc54ad2::t_8afb2c12cc00f1 34
+apps/mobile/src/app/(tabs)/settings.tsx
+  s_5a75072aebe66a::t_784227cf237179 5
+apps/mobile/src/app/(tabs)/index.tsx
+  s_5a75072aebe66a::t_784227cf237179 5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "cbbb0a79a7830bed7a18390e8d4b1532d46e76da",
+  "prompts": {},
+  "sessions": {
+    "s_0765937bc54ad2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "8e2a3a81-5e20-432e-a9f8-f2ff452b485d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Daniel Studera <daniel.studera@gmail.com>"
+    },
+    "s_5a75072aebe66a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2316c-fe0c-7d02-beee-3e848586e400",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Daniel Studera <daniel.studera@gmail.com>"
+    }
+  }
+}
