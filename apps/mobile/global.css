@@ -26,4 +26,10 @@
   --color-entlang-tertiary-colour: var(--color-entlang-mint-leaf);
   --color-entlang-error: var(--color-entlang-red-flag);
   --color-entlang-quaternary-colour: var(--color-entlang-platinum);
+
+  /* Figma's navbar/glas uses a translucent white gradient and blur.
+     The app uses this opaque fallback when Liquid Glass is unavailable. */
+  --color-entlang-tab-bar-surface: #f0f3f2;
+  /* Figma sets this color directly on the drop shadow. */
+  --color-entlang-tab-bar-shadow: rgba(43, 79, 82, 0.15);
 }

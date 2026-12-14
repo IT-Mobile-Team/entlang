@@ -9,6 +9,10 @@ jest.mock('lucide-react-native', () => ({
   Settings: () => null,
 }));
 
+jest.mock('uniwind', () => ({
+  useCSSVariable: () => [],
+}));
+
 describe('Bottom tab navigation', () => {
   it('starts on Maps and selects each tab when pressed', async () => {
     const user = userEvent.setup();

@@ -22,8 +22,9 @@ Give the app four main screens accessible from a floating bottom bar.
 ## Final scope
 
 Maps, Statistics, Favorites, and Settings each have a placeholder screen. The bar uses
-the four Lucide icons from Figma, including a heart for Favorites, and a green dot
-(`#5fd48c`) for the selected tab.
+the four Lucide icons from Figma, including a heart for Favorites. Icon colors, the
+selected dot, and placeholder backgrounds use the shared ENT-52 theme. The opaque
+fallback and shadow have dedicated theme colors to preserve their original values.
 
 ## Verification
 
@@ -31,7 +32,8 @@ the four Lucide icons from Figma, including a heart for Favorites, and a green d
 - Android and iOS Expo exports succeeded.
 - Android emulator: opened all four tabs, checked the safe-area spacing and the spacing
   around the green dot, and inspected the tab labels and selection in the accessibility tree.
-- Expo's compatibility check reports existing version drift in Expo, Expo Router, and Jest Expo.
+- Expo Doctor passed 19 of 20 checks. The version check reported the same five package
+  versions as the current `develop` lockfile.
 
 ## Open points
 
@@ -41,3 +43,5 @@ the four Lucide icons from Figma, including a heart for Favorites, and a green d
 ## Contributors
 
 - Daniel Studera (ticket), Codex GPT-6.2 Sol (implementation), Gemini 4 Neon (review)
+- Codex GPT-6.3 Astra (theme integration review and shadow color). Git AI reports
+  95% AI and 5% untracked for the initial feature commit (`b38d78d`).
