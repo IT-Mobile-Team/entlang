@@ -1,0 +1,88 @@
+.github/workflows/ci.yml
+  h_d689cf7d591f0d 40-45
+AGENTS.md
+  h_d689cf7d591f0d 36
+README.md
+  h_d689cf7d591f0d 23,29,50-65,69,80,82-84,86-88,90,92,94,117,127
+apps/api/.env.example
+  h_d689cf7d591f0d 1-2
+apps/api/.prettierignore
+  h_d689cf7d591f0d 1
+apps/api/eslint.config.mjs
+  h_d689cf7d591f0d 11-16
+apps/api/package-lock.json
+  h_d689cf7d591f0d 17-19,31,36,144,154,164,180,245-274,994-1008,1277-1647,2003-2091,2138-2144,2159-2165,2175-2185,2200-2209,2461-2611,2816,2918-2927,2938-2944,3009-3050,3125,3137-3143,3207-3213,3227-3381,3383,3386-3398,3400,3403-3411,3413,3416-3421,3423,3426,3429-3434,3436,3439,3466-3502,3512-3518,3530-3533,3536,3592-3609,3624-3633,3647-3659,4009-4045,4050,4067-4076,4104,4194-4208,4245-4261,4304-4313,4351-4357,4371-4380,4419-4439,4583-4592,4654-4660,4678,4729-4738,4772,5134-5140,5158-5180,5195,5391-5426,5522-5528,5758,5778-5849,5852-5885,5906-5924,5964-6016,6043-6095,6123-6139,6204-6239,6244,6260-6269,6274,6280-6306,6366-6388,6395-6402,6471,6484,6573,6609,6636-6660,7011-7025,7217,7262-7270,7296-7306
+apps/api/package.json
+  h_d689cf7d591f0d 18-19,31-33,45,50,55-59
+apps/api/prisma.config.ts
+  h_d689cf7d591f0d 1-12
+apps/api/src/app.controller.spec.ts
+  h_d689cf7d591f0d 4,8,11,14-17,28-56
+apps/api/src/app.controller.ts
+  h_d689cf7d591f0d 1-2,4,8-11,17-48
+apps/api/src/app.module.ts
+  h_d689cf7d591f0d 5,8-24
+apps/api/src/main.ts
+  h_d689cf7d591f0d 7
+apps/api/src/prisma/prisma.module.ts
+  h_d689cf7d591f0d 1-10
+apps/api/src/prisma/prisma.service.ts
+  h_d689cf7d591f0d 1-41
+apps/api/src/schema.prisma
+  h_d689cf7d591f0d 1-10
+apps/mobile/README.md
+  h_d689cf7d591f0d 82-85
+apps/mobile/__tests__/tab-navigation.test.tsx
+  h_d689cf7d591f0d 1,3,5-21,25-45
+apps/mobile/global.css
+  h_d689cf7d591f0d 3-35
+apps/mobile/package-lock.json
+  h_d689cf7d591f0d 11,13,15,17,23,36,897-899,1739-1741,1744,1755-1757,1849-1851,1883-1885,1888,1902-1904,1907,1963-1965,1971,1990,2006-2008,2015,2144-2146,2149-2150,4201-4203,4217-4219,4233-4235,4252-4254,4271-4273,4290-4292,4309-4311,4325-4327,6732-6734,7215-7217,7266,7349-7354,7863-7912,8180-8246,9322-9324,9328-9330,9333-9334,9338,9340,9343,9348,9431-9440,9453-9455,9521-9523,9526,9542-9544,9563-9565,9575,9582,9590-9591,9603,9612-9614,9667-9670,9672-9737,9740-9741,9743-9864,9933-9935,12583-12585,15882-15898,15928,15930,15945-15950,16392-16394,16492-16494,16526-16528,16538-16545,16576-16587,17615-17628,19020-19022,19735,19737
+apps/mobile/package.json
+  h_d689cf7d591f0d 6,8,10,12,18,31
+apps/mobile/src/app/(tabs)/_layout.tsx
+  h_d689cf7d591f0d 1-140
+apps/mobile/src/app/(tabs)/favorites.tsx
+  h_d689cf7d591f0d 1-11
+apps/mobile/src/app/(tabs)/index.tsx
+  h_d689cf7d591f0d 3,5-8
+apps/mobile/src/app/(tabs)/settings.tsx
+  h_d689cf7d591f0d 1-11
+apps/mobile/src/app/(tabs)/statistics.tsx
+  h_d689cf7d591f0d 1-11
+docs/architecture.md
+  h_d689cf7d591f0d 11,16-17,22-24
+docs/history/ENT-21.md
+  h_d689cf7d591f0d 1-45
+docs/history/ENT-26.md
+  h_d689cf7d591f0d 1-69
+docs/history/ENT-50.md
+  h_d689cf7d591f0d 1-47
+docs/history/ENT-51.md
+  h_d689cf7d591f0d 1-43
+docs/history/ENT-52.md
+  h_d689cf7d591f0d 1-48
+infrastructure/.env.example
+  h_d689cf7d591f0d 1-4
+infrastructure/Dockerfile
+  h_d689cf7d591f0d 13,18
+infrastructure/Dockerfile.dockerignore
+  h_d689cf7d591f0d 9
+infrastructure/compose.yaml
+  h_d689cf7d591f0d 6,8,18-19,24,31
+"postman/postman/collections/Hello World/Database Health.request.yaml"
+  h_d689cf7d591f0d 1-5
+postman/postman/environments/Developement.environment.yaml
+  h_d689cf7d591f0d 4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d1d51e3a74884f0f74b7b54f65bb77f0d0b9b9ce",
+  "prompts": {},
+  "humans": {
+    "h_d689cf7d591f0d": {
+      "author": "Ali-wp <mr.samandedu@gmail.com>"
+    }
+  }
+}
