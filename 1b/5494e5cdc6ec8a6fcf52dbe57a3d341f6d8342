@@ -1,0 +1,124 @@
+docs/architecture.md
+  s_5a75072aebe66a::t_1f09ae2721a163 22-24
+  s_0765937bc54ad2::t_3c78d318aff81a 11
+  s_5a75072aebe66a::t_af811d19e62936 16-17
+apps/mobile/package.json
+  s_0765937bc54ad2::t_3c78d318aff81a 8,12,18
+  s_5a75072aebe66a::t_af811d19e62936 6,10,31
+apps/mobile/src/app/(tabs)/statistics.tsx
+  s_5a75072aebe66a::t_1f09ae2721a163 1-4,6-11
+  s_5a75072aebe66a::t_784227cf237179 5
+apps/mobile/README.md
+  s_5a75072aebe66a::t_1f09ae2721a163 83
+  s_0765937bc54ad2::t_3c78d318aff81a 82,84-85
+docs/history/ENT-50.md
+  s_5a75072aebe66a::t_1f09ae2721a163 15,17-18,24,40
+  s_0765937bc54ad2::t_3c78d318aff81a 1-14,16,19-23,28-34,37-39,41-45
+  s_0765937bc54ad2::t_8afb2c12cc00f1 26-27,46-47
+  s_5a75072aebe66a::t_784227cf237179 25
+  s_5a75072aebe66a::t_bfd23aaf572d02 35-36
+apps/mobile/src/app/(tabs)/settings.tsx
+  s_0765937bc54ad2::t_3c78d318aff81a 1-4,6-11
+  s_5a75072aebe66a::t_784227cf237179 5
+apps/mobile/__tests__/tab-navigation.test.tsx
+  s_0765937bc54ad2::t_3c78d318aff81a 1,3,5-6,8-11,16,18-21,26-27,29-33,36,38-45
+  s_5a75072aebe66a::t_1f09ae2721a163 17,25,28,34,37
+  s_5a75072aebe66a::t_79e0f76e206974 7,35
+  s_5a75072aebe66a::t_bfd23aaf572d02 12-15
+apps/mobile/src/app/(tabs)/_layout.tsx
+  s_0765937bc54ad2::t_3c78d318aff81a 1-6,8-9,11-12,35-46,48-52,58-63,68-72,74,79-82,84-97,99,107,109-122,124-128,129-136,140
+  s_5a75072aebe66a::t_f10199298412d5 14-18,34
+  s_5a75072aebe66a::t_e3c3d9c3581a6a 7
+  s_0765937bc54ad2::t_c34bfc53ad3861 13,19-33,73,77,83,98,100-104,106,123,139
+  s_5a75072aebe66a::t_784227cf237179 10,47,54-55,57,64-67,108
+  s_0765937bc54ad2::t_44e086060708a8 105,137-138
+  s_0765937bc54ad2::t_8afb2c12cc00f1 53,56,75-76,78
+apps/mobile/src/app/(tabs)/index.tsx
+  s_0765937bc54ad2::t_3c78d318aff81a 6,8
+  s_5a75072aebe66a::t_1f09ae2721a163 3,7
+  s_5a75072aebe66a::t_784227cf237179 5
+apps/mobile/package-lock.json
+  s_5a75072aebe66a::t_d17470e44490cd 13,17,23,7349-7354,7863-7912,8180-8246,9453-9455,15882-15898,15945-15950,16576-16587,17615-17628
+  s_5a75072aebe66a::t_7abacf5c2e867e 11,15,36,897-899,1739-1741,1744,1755-1757,1849-1851,1883-1885,1888,1902-1904,1907,1963-1965,1971,1990,2006-2008,2015,2144-2146,2149-2150,4201-4203,4217-4219,4233-4235,4252-4254,4271-4273,4290-4292,4309-4311,4325-4327,6732-6734,7215-7217,7266,9322-9324,9328-9330,9333-9334,9338,9340,9343,9348,9431-9440,9521-9523,9526,9542-9544,9563-9565,9575,9582,9590-9591,9603,9612-9614,9667-9670,9672-9737,9740-9741,9743-9864,9933-9935,12583-12585,15928,15930,16392-16394,16492-16494,16526-16528,16538-16545,19020-19022,19735,19737
+infrastructure/compose.yaml
+  s_5a75072aebe66a::t_af811d19e62936 6,8,18-19,24,31
+apps/api/src/prisma/prisma.service.ts
+  s_5a75072aebe66a::t_af811d19e62936 1-41
+apps/mobile/global.css
+  s_5a75072aebe66a::t_af811d19e62936 3-28,35
+  s_0765937bc54ad2::t_833fca368912e3 30-31,33
+  s_5a75072aebe66a::t_784227cf237179 29,32
+  s_0765937bc54ad2::t_8afb2c12cc00f1 34
+docs/history/ENT-21.md
+  s_5a75072aebe66a::t_af811d19e62936 1-45
+.github/workflows/ci.yml
+  s_5a75072aebe66a::t_af811d19e62936 40-45
+apps/api/src/main.ts
+  s_5a75072aebe66a::t_af811d19e62936 7
+README.md
+  s_5a75072aebe66a::t_af811d19e62936 23,29,50-65,69,80,82-84,86-88,90,92,94,117,127
+docs/history/ENT-52.md
+  s_5a75072aebe66a::t_af811d19e62936 1-48
+docs/history/ENT-51.md
+  s_5a75072aebe66a::t_af811d19e62936 1-43
+apps/api/src/app.controller.ts
+  s_5a75072aebe66a::t_af811d19e62936 1-2,4,8-11,17-48
+AGENTS.md
+  s_5a75072aebe66a::t_af811d19e62936 36
+apps/api/src/app.controller.spec.ts
+  s_5a75072aebe66a::t_af811d19e62936 4,8,11,14-17,28-56
+apps/api/src/prisma/prisma.module.ts
+  s_5a75072aebe66a::t_af811d19e62936 1-10
+apps/api/.prettierignore
+  s_5a75072aebe66a::t_af811d19e62936 1
+apps/api/prisma.config.ts
+  s_5a75072aebe66a::t_af811d19e62936 1-12
+infrastructure/.env.example
+  s_5a75072aebe66a::t_af811d19e62936 1-4
+infrastructure/Dockerfile
+  s_5a75072aebe66a::t_af811d19e62936 13,18
+apps/api/eslint.config.mjs
+  s_5a75072aebe66a::t_af811d19e62936 11-16
+infrastructure/Dockerfile.dockerignore
+  s_5a75072aebe66a::t_af811d19e62936 9
+"postman/postman/collections/Hello World/Database Health.request.yaml"
+  s_5a75072aebe66a::t_af811d19e62936 1-5
+postman/postman/environments/Developement.environment.yaml
+  s_5a75072aebe66a::t_af811d19e62936 4
+apps/api/package.json
+  s_5a75072aebe66a::t_af811d19e62936 18-19,31-33,45,50,55-59
+apps/api/src/schema.prisma
+  s_5a75072aebe66a::t_af811d19e62936 1-10
+apps/api/.env.example
+  s_5a75072aebe66a::t_af811d19e62936 1-2
+apps/api/src/app.module.ts
+  s_5a75072aebe66a::t_af811d19e62936 5,8-24
+apps/api/package-lock.json
+  s_5a75072aebe66a::t_4c65ee00d5bd62 17-19,31,36,144,154,164,180,245-274,994-1008,1277-1647,2003-2091,2138-2144,2159-2165,2175-2185,2200-2209,2461-2611,2816,2918-2927,2938-2944,3009-3050,3125,3137-3143,3207-3213,3227-3381,3383,3386-3398,3400,3403-3411,3413,3416-3421,3423,3426,3429-3434,3436,3439,3466-3502,3512-3518,3530-3533,3536,3592-3609,3624-3633,3647-3659,4009-4045,4050,4067-4076,4104,4194-4208,4245-4261,4304-4313,4351-4357,4371-4380,4419-4439,4583-4592,4654-4660,4678,4729-4738,4772,5134-5140,5158-5180,5195,5391-5426,5522-5528,5758,5778-5849,5852-5885,5906-5924,5964-6016,6043-6095,6123-6139,6204-6239,6244,6260-6269,6274,6280-6306,6366-6388,6395-6402,6471,6484,6573,6609,6636-6660,7011-7025,7217,7262-7270,7296-7306
+apps/mobile/src/app/(tabs)/favorites.tsx
+  s_5a75072aebe66a::t_784227cf237179 5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "1b5494e5cdc6ec8a6fcf52dbe57a3d341f6d8342",
+  "prompts": {},
+  "sessions": {
+    "s_0765937bc54ad2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "8e2a3a81-5e20-432e-a9f8-f2ff452b485d",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Daniel Studera <daniel.studera@gmail.com>"
+    },
+    "s_5a75072aebe66a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2316c-fe0c-7d02-beee-3e848586e400",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Daniel Studera <daniel.studera@gmail.com>"
+    }
+  }
+}
