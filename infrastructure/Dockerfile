@@ -10,6 +10,7 @@ RUN npm ci
 
 COPY apps/api ./
 
+RUN npx prisma generate
 RUN npm run build
 
 EXPOSE 3000
