@@ -1,0 +1,83 @@
+apps/api/src/app.controller.ts
+  s_3e2e4176a88e0e::t_565c59437c725c 1-2,4,8-11,17-30,35-36
+  s_3e2e4176a88e0e::t_eb846da2235b43 31-34
+  s_3e2e4176a88e0e::t_ab898b66f21aca 37
+infrastructure/compose.yaml
+  s_3e2e4176a88e0e::t_c8c09e887430ab 18,31
+  s_3e2e4176a88e0e::t_ded17affe0886b 6,19
+  s_3e2e4176a88e0e::t_335f9b86014668 8,24
+apps/api/src/prisma/prisma.service.ts
+  s_3e2e4176a88e0e::t_3057ada13d5b19 1-10,13-22,30-35,37-41,47-53
+  s_3e2e4176a88e0e::t_656f272e819494 11-12,23-29
+  s_3e2e4176a88e0e::t_565c59437c725c 36,42-46
+docs/architecture.md
+  s_3e2e4176a88e0e::t_3057ada13d5b19 16-17
+docs/history/ENT-21.md
+  s_3e2e4176a88e0e::t_cdf31cdbf02f79 25
+  s_3e2e4176a88e0e::t_478a52ed4fbf56 1-24,26-36
+  s_3e2e4176a88e0e::t_22c220db04dc20 37-43
+apps/api/src/prisma/prisma.module.ts
+  s_3e2e4176a88e0e::t_c8c09e887430ab 1-10
+apps/api/package.json
+  s_3e2e4176a88e0e::t_3057ada13d5b19 18-19
+  s_3e2e4176a88e0e::t_6ccbb0f074695b 45,50
+  s_3e2e4176a88e0e::t_693230e42553eb 55-59
+  s_3e2e4176a88e0e::t_0c30d30bfe1208 31-33
+"postman/postman/collections/Hello World/Database Health.request.yaml"
+  s_3e2e4176a88e0e::t_565c59437c725c 1-5
+AGENTS.md
+  s_3e2e4176a88e0e::t_335f9b86014668 36
+apps/api/src/schema.prisma
+  s_3e2e4176a88e0e::t_c8c09e887430ab 1-10
+.github/workflows/ci.yml
+  s_3e2e4176a88e0e::t_335f9b86014668 41,44
+  s_3e2e4176a88e0e::t_c8c09e887430ab 40,42-43,45
+apps/api/prisma.config.ts
+  s_3e2e4176a88e0e::t_c8c09e887430ab 1-12
+apps/api/.prettierignore
+  s_3e2e4176a88e0e::t_c8c09e887430ab 1
+infrastructure/Dockerfile.dockerignore
+  s_3e2e4176a88e0e::t_c8c09e887430ab 9
+apps/api/eslint.config.mjs
+  s_3e2e4176a88e0e::t_c8c09e887430ab 11-16
+apps/api/src/app.module.ts
+  s_3e2e4176a88e0e::t_c8c09e887430ab 5,8-24
+README.md
+  s_3e2e4176a88e0e::t_ded17affe0886b 50,83-84,90
+  s_3e2e4176a88e0e::t_335f9b86014668 29,54,57-60,69,80,82,86-88,92,94,117,127
+  s_3e2e4176a88e0e::t_478a52ed4fbf56 63
+  s_3e2e4176a88e0e::t_3057ada13d5b19 23,51-53,55-56,61-62,64-65
+infrastructure/.env.example
+  s_3e2e4176a88e0e::t_ded17affe0886b 1,4
+  s_3e2e4176a88e0e::t_c8c09e887430ab 2
+  s_3e2e4176a88e0e::t_4d678497a3a225 3
+apps/api/src/main.ts
+  s_3e2e4176a88e0e::t_c8c09e887430ab 7
+apps/api/src/app.controller.spec.ts
+  s_3e2e4176a88e0e::t_565c59437c725c 4,8,11,14-17,28-47
+  s_3e2e4176a88e0e::t_a723b70756b639 48
+infrastructure/Dockerfile
+  s_3e2e4176a88e0e::t_335f9b86014668 13
+  s_3e2e4176a88e0e::t_c8c09e887430ab 18
+apps/api/.env.example
+  s_3e2e4176a88e0e::t_c8c09e887430ab 1
+  s_3e2e4176a88e0e::t_ded17affe0886b 2
+apps/api/package-lock.json
+  s_3e2e4176a88e0e::t_5dc9531f5b94f0 17-19,31,36,144,154,164,180,245-274,994-1008,1277-1647,2003-2091,2138-2144,2159-2165,2175-2185,2200-2209,2461-2611,2816,2918-2927,2938-2944,3009-3050,3125,3137-3143,3207-3213,3227-3381,3383,3386-3398,3400,3403-3411,3413,3416-3421,3423,3426,3429-3434,3436,3439,3466-3502,3512-3518,3530-3533,3536,3592-3609,3624-3633,3647-3659,4009-4045,4050,4067-4076,4104,4194-4208,4245-4261,4304-4313,4351-4357,4371-4380,4419-4439,4583-4592,4654-4660,4678,4729-4738,4772,5134-5140,5158-5180,5195,5391-5426,5522-5528,5758,5778-5849,5852-5885,5906-5924,5964-6016,6043-6095,6123-6139,6204-6239,6244,6260-6269,6274,6280-6306,6366-6388,6395-6402,6471,6484,6573,6609,6636-6660,7011-7025,7217,7262-7270,7296-7306
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "e3364e74f161f831fada8c4e08f522114c8ab163",
+  "prompts": {},
+  "sessions": {
+    "s_3e2e4176a88e0e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23ba7-381e-7de0-af53-c496f36fd719",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Csongor Jánosi <jns.csngr@gmail.com>"
+    }
+  }
+}

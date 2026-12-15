@@ -1,0 +1,24 @@
+docs/history/ENT-52.md
+  s_5f03d63d1d5fbb::t_aac2b4f2cda0ba 41-43
+  s_5f03d63d1d5fbb::t_08dd578f55f426 47-48
+  s_5f03d63d1d5fbb::t_bdedd4e0a13f90 35-36
+  s_5f03d63d1d5fbb::t_3356bf256d5b64 21-22
+apps/mobile/global.css
+  s_5f03d63d1d5fbb::t_e0a37c55d28daf 19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "a1168a531e84c1c6632aca5db4fa0abd9a7dfc50",
+  "prompts": {},
+  "sessions": {
+    "s_5f03d63d1d5fbb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e7d4b7ce-7325-4852-9973-95c653c04167",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Daniel Studera <daniel.studera@gmail.com>"
+    }
+  }
+}

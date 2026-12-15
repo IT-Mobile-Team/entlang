@@ -1,0 +1,30 @@
+apps/api/src/app.controller.spec.ts
+  s_2c2c89d20ad674::t_3ad47c80410a28 41-43
+  s_2c2c89d20ad674::t_e0ed59ee4e0c66 8,11,16,30-39,45,49,51
+docs/history/ENT-21.md
+  s_2c2c89d20ad674::t_1026f55b9ea774 44-45
+apps/api/src/app.controller.ts
+  s_2c2c89d20ad674::t_e0ed59ee4e0c66 20-27,30,36,41
+  s_2c2c89d20ad674::t_3ad47c80410a28 38-40
+  s_2c2c89d20ad674::t_1d38c0a8fdac7e 19
+apps/api/src/prisma/prisma.service.ts
+  s_2c2c89d20ad674::t_e0ed59ee4e0c66 21-22,29
+"postman/postman/collections/Hello World/Database Health.request.yaml"
+  s_2c2c89d20ad674::t_e0ed59ee4e0c66 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "891940c04415b4fb04a90827f49120fe7252d5dd",
+  "prompts": {},
+  "sessions": {
+    "s_2c2c89d20ad674": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25bd0-d39e-7163-9a25-0a290128a7df",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Csongor Jánosi <jns.csngr@gmail.com>"
+    }
+  }
+}
