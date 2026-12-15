@@ -2,6 +2,8 @@
 export const MIN_STEPS = 1000;
 export const MAX_STEPS = 8000;
 export const STEP_LENGTH_M = 0.7;
+export const DEFAULT_STEPS = 3760;
+export const STEP_SIZE = 10;
 
 export function stepsToKm(steps: number): number {
   return (steps * STEP_LENGTH_M) / 1000;
