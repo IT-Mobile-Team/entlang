@@ -1,0 +1,20 @@
+docs/history/ENT-29.md
+  s_5f8a1162b7c9da::t_12e0f51fa09748 8,13-16,20,24,29-31,35
+  s_5f8a1162b7c9da::t_9c601eb5d268c9 25
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "066be3828655b4024f1605568dd074d6f8dd8442",
+  "prompts": {},
+  "sessions": {
+    "s_5f8a1162b7c9da": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2fbaec6a-f6f1-4bb2-ae5e-3c0ac0505ca6",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Ali-wp <mr.samandedu@gmail.com>"
+    }
+  }
+}
