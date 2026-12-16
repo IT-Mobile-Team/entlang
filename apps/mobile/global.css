@@ -32,4 +32,56 @@
   --color-entlang-tab-bar-surface: #f0f3f2;
   /* Figma sets this color directly on the drop shadow. */
   --color-entlang-tab-bar-shadow: rgba(43, 79, 82, 0.15);
+
+  /* Each family points to one file so Android does not have to infer the weight. */
+  --font-quicksand-medium: Quicksand_500Medium;
+  --font-quicksand-semibold: Quicksand_600SemiBold;
+  --font-quicksand-bold: Quicksand_700Bold;
+  --font-comfortaa-bold: Comfortaa_700Bold;
+
+  /* Figma: box1, box/Shadow, box/shadow light and Button NEW (drop shadow only). */
+  --shadow-entlang-card: 0px 6px 7px 1px rgba(54, 54, 54, 0.04);
+  --shadow-entlang-box: 0px 10px 28px 0px rgba(44, 79, 82, 0.15);
+  --shadow-entlang-box-light: 0px 8px 24px 0px rgba(44, 79, 82, 0.08);
+  --shadow-entlang-button: 0px 6px 16px 0px rgba(0, 0, 0, 0.25);
+}
+
+@utility text-display-l {
+  @apply font-comfortaa-bold text-[30px] leading-[36px];
+}
+
+@utility text-display-m {
+  @apply font-comfortaa-bold text-[28px] leading-[36px];
+}
+
+@utility text-heading-m {
+  @apply font-comfortaa-bold text-[22px] leading-[28px];
+}
+
+@utility text-heading-s {
+  @apply font-comfortaa-bold text-[17px] leading-[22px];
+}
+
+@utility text-label-m {
+  @apply font-quicksand-bold text-[15px] leading-[20px];
+}
+
+@utility text-label-s {
+  @apply font-quicksand-semibold text-[13px] leading-[18px];
+}
+
+@utility text-body-m {
+  @apply font-quicksand-medium text-[15px] leading-[21px];
+}
+
+@utility text-body-s {
+  @apply font-quicksand-medium text-[13px] leading-[18px];
+}
+
+@utility text-caption {
+  @apply font-quicksand-medium text-[12px] leading-[16px];
+}
+
+@utility text-button {
+  @apply font-quicksand-bold text-[16px] leading-[24px];
 }
