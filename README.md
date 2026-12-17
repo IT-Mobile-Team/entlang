@@ -5,7 +5,7 @@ Rules for AI agents and where docs go: [`AGENTS.md`](AGENTS.md).
 
 ## Quick setup
 
-How to set up the repo to start developing (backend only for now).
+How to set up the repo to start developing: the backend and the mobile app.
 
 ### Prerequisites
 
@@ -63,6 +63,31 @@ npx prisma studio                            # inspect the database in Prisma St
 Validation and generation work without `DATABASE_URL` or a running database. The API, migrations and Studio need a reachable PostgreSQL instance. Once a model is added, create the first migration under `apps/api/prisma/migrations/`, then regenerate the client.
 
 The shared generator and datasource live in `apps/api/src/schema.prisma`. Add model files beside their NestJS modules, for example `apps/api/src/users/user.prisma`. The generated client in `apps/api/src/generated/prisma/` is gitignored.
+
+### Local setup (mobile)
+
+The app uses native code (the MapLibre map), so it runs in a
+[development build](https://docs.expo.dev/develop/development-builds/introduction/), not in Expo Go.
+
+- Android: [Android Studio](https://docs.expo.dev/workflow/android-studio-emulator/) with the Android SDK,
+  and an emulator or a phone with USB debugging. Works on macOS, Windows and Linux.
+- iOS: macOS with [Xcode](https://docs.expo.dev/workflow/ios-simulator/) for the simulator or an iPhone.
+  Without a Mac, iOS builds need EAS Build.
+
+```bash
+cd apps/mobile
+npm ci
+npm run android   # or: npm run ios
+```
+
+- The first run builds the native app and installs it on the running emulator, simulator or connected device.
+  This takes a few minutes. Afterwards, `npm start` is enough for JavaScript changes.
+- Build again after adding a package with native code or changing `app.json`. Run `npx expo prebuild --clean`
+  first, so the native folders pick up the new config, then `npm run android` or `npm run ios`.
+  The generated `android/` and `ios/` folders are not committed.
+- Install Expo packages with `npx expo install <package>` so the versions match the SDK.
+  `npm run doctor` runs [Expo Doctor](https://docs.expo.dev/develop/tools/#expo-doctor) to check this.
+- All available scripts are in `apps/mobile/package.json`.
 
 ### Docker Compose
 

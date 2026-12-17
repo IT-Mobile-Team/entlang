@@ -6,7 +6,7 @@ Quick setup (install, run, env variables) lives in the root `README.md`. Plannin
 ## Repo layout
 
 - `apps/api/` – NestJS API (ESM, Vitest, Swagger UI at `/api`)
-- `apps/mobile/` – React Native app (planned, ENT-17)
+- `apps/mobile/` – React Native app (Expo, Expo Router, MapLibre)
 - `infrastructure/` – Docker / Compose
 - `postman/` – Postman collections
 - `docs/` – cross-cutting dev docs and per-ticket history (see `docs/README.md`)
@@ -34,6 +34,7 @@ Tool-specific config (hooks, permissions, MCP servers) stays per tool, e.g. `.cl
 
 Before finishing, run the CI checks (`.github/workflows/ci.yml`) for every app that changed.
 API, from `apps/api/`: `npx prisma validate && npx prisma generate && npm run lint && npm run format:check && npm run build && npm test`
+Mobile, from `apps/mobile/` (not in CI yet, run locally): `npm run lint && npm run format:check && npm run typecheck && npm test`
 
 ## AI attribution (git-ai)
 

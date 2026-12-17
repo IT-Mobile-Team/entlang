@@ -9,10 +9,6 @@ jest.mock('lucide-react-native', () => ({
   Settings: () => null,
 }));
 
-jest.mock('uniwind', () => ({
-  useCSSVariable: () => [],
-}));
-
 describe('Bottom tab navigation', () => {
   it('starts on Maps and selects each tab when pressed', async () => {
     const user = userEvent.setup();
@@ -21,8 +17,12 @@ describe('Bottom tab navigation', () => {
       Platform.OS === 'ios' ? `${title}, tab, ${position} of 4` : title;
     await renderRouter('./src/app');
 
+    const mapsContent = () =>
+      screen.getByText('How would you like to reach your step goal today?');
+
     expect(screen).toHavePathname('/');
-    expect(screen.getByRole('header', { name: 'Maps' })).toBeVisible();
+    expect(mapsContent()).toBeVisible();
+    expect(screen.queryByLabelText(/steps$/i)).toBeNull();
     expect(
       screen.getByRole(tabRole, {
         name: tabName('Maps', 1),
@@ -40,7 +40,11 @@ describe('Bottom tab navigation', () => {
       await user.press(screen.getByRole(tabRole, { name }));
 
       expect(screen).toHavePathname(pathname);
-      expect(screen.getByRole('header', { name: label })).toBeVisible();
+      expect(
+        label === 'Maps'
+          ? mapsContent()
+          : screen.getByRole('header', { name: label }),
+      ).toBeVisible();
       expect(screen.getByRole(tabRole, { name, selected: true })).toBeVisible();
     }
   });
